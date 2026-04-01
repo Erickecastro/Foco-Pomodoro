@@ -6,12 +6,12 @@ Projeto Python utilizando PyQt5 para gerenciamento de tempo no método Pomodoro.
 
 - Timer regressivo com ciclos de foco e pausa
 - Alarme sonoro ao encerrar o ciclo
-- Seleção de tempo: 5, 15, 25, 45 e 60 minutos
-- Barra circular mostrando o progresso do ciclo
+- Seleção de tempo: 5, 15, 25, 45 ou 60 minutos
+- Barra circular exibindo o progresso
 
 # Necessário
 
-- Python 3.14.3
+- Python 3.14.x
 - PyQt5
 
 # Como executar
