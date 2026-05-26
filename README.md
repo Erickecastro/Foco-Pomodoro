@@ -1,6 +1,6 @@
 # Foco Pomodoro
 
-Projeto Python utilizando PyQt5 para gerenciamento de tempo no método Pomodoro.
+Projeto feito na linguagem Python para gerenciamento de tempo no método Pomodoro.
 
 # Recursos
 
