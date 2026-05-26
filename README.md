@@ -16,5 +16,5 @@ Projeto feito na linguagem Python para gerenciamento de tempo no método Pomodor
 
 # Como executar
 
-- Apenas instalar a biblioteca PyQt5:
+- Apenas instalar a biblioteca PyQt5 através do terminal:
 pip install PyQt5
