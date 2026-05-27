@@ -4,6 +4,7 @@ Projeto feito na linguagem Python para gerenciamento de tempo no método Pomodor
 
 # Recursos
 
+- Interface interativa
 - Timer regressivo com ciclos de foco e pausa
 - Alarme sonoro ao encerrar o ciclo
 - Seleção de tempo: 5, 15, 25, 45 ou 60 minutos
